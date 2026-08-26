@@ -1,0 +1,6 @@
+{
+  "name": "Deyonak",
+  "description": "تطبيق ديونك المتكامل لإدارة الديون، الحسابات، والعملاء مع ميزات التقارير والمزامنة السحابية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
